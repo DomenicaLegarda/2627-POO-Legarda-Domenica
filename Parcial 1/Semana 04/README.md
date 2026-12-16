@@ -1,6 +1,6 @@
 # Sistema de Gestión de Restaurante
 
-## Datos del estudiante
+## Autor
 **Nombre:** Legarda Mendoza Domenica Stefany
 
 ## Descripción del sistema
